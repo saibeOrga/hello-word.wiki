@@ -1,1 +1,1 @@
-* Welcome to the hello-word wiki!
+= Welcome to the hello-word wiki!
